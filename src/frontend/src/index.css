@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+    /* Dark trading theme — always dark */
+    --background: 0.09 0.008 220;
+    --foreground: 0.93 0.005 210;
+    --card: 0.12 0.008 218;
+    --card-foreground: 0.93 0.005 210;
+    --popover: 0.15 0.008 218;
+    --popover-foreground: 0.93 0.005 210;
+    --primary: 0.69 0.12 72;
+    --primary-foreground: 0.09 0.008 220;
+    --secondary: 0.18 0.008 218;
+    --secondary-foreground: 0.93 0.005 210;
+    --muted: 0.16 0.006 218;
+    --muted-foreground: 0.68 0.01 210;
+    --accent: 0.69 0.12 72;
+    --accent-foreground: 0.09 0.008 220;
+    --destructive: 0.58 0.22 25;
+    --destructive-foreground: 0.98 0 0;
+    --border: 0.22 0.01 210;
+    --input: 0.22 0.01 210;
+    --ring: 0.69 0.12 72;
+    --gold: 0.69 0.12 72;
+    --gold-highlight: 0.74 0.13 75;
+    --green: 0.72 0.18 155;
+    --red: 0.58 0.22 25;
+    --chart-1: 0.69 0.12 72;
+    --chart-2: 0.72 0.18 155;
+    --chart-3: 0.58 0.22 25;
+    --chart-4: 0.6 0.118 184;
+    --chart-5: 0.628 0.265 303;
+    --sidebar: 0.12 0.008 218;
+    --sidebar-foreground: 0.93 0.005 210;
+    --sidebar-primary: 0.69 0.12 72;
+    --sidebar-primary-foreground: 0.09 0.008 220;
+    --sidebar-accent: 0.18 0.008 218;
+    --sidebar-accent-foreground: 0.93 0.005 210;
+    --sidebar-border: 0.22 0.01 210;
+    --sidebar-ring: 0.69 0.12 72;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    color-scheme: dark;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  .serif {
+    font-family: "Playfair Display", serif;
+  }
+}
